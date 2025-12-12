@@ -1,0 +1,11 @@
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+node_modules/
+npm-debug.log
+
+.idea/
+.vscode/

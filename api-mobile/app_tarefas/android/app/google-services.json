@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "370649081842",
+    "project_id": "app-tarefas-firebase",
+    "storage_bucket": "app-tarefas-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:370649081842:android:ab6c01b35c4ab353a66d6b",
+        "android_client_info": {
+          "package_name": "com.api_mobile.app_tarefas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkPYKFjNmP7miCflnloxkYq-g3U228TQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
